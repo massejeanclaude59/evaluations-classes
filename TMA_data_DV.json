@@ -6099,6 +6099,84 @@
           "_open": false
         }
       ]
+    },
+    {
+      "id": "eval1796244786065",
+      "projetId": "proj1794954432537",
+      "projetNom": "Pose de tablette",
+      "classeId": "c1",
+      "classeNom": "2TMA",
+      "profId": "p3",
+      "date": "2026-12-02",
+      "isCCF": false,
+      "eleveNotes": {
+        "s1787998954062": {
+          "C1.23": null,
+          "C1.21": null,
+          "C2.41": null,
+          "C2.42": null,
+          "C3.13": null,
+          "C3.15": null,
+          "C4.11": null,
+          "C4.12": null,
+          "C4.17": null,
+          "C4.18": null,
+          "C6.32": null
+        }
+      },
+      "blocsSnapshot": [
+        {
+          "capId": "C1",
+          "ctId": "C1.2",
+          "contexte": "repérer et analyser les étapes pour fabriquer en atelier et poser sur chantier mes 2 tablettes de niveau (ex. : découpe du mélaminé, chants, tasseau à 45°, dominos, calcul avec déduction de 19 mm, pose et contrôle de niveau).",
+          "itemIds": [
+            "C1.23",
+            "C1.21"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C2",
+          "ctId": "C2.4",
+          "contexte": "Recensement des phases et des moyens humains et matériels pour la fabrication en atelier et la pose sur chantier de 2 tablettes-présentoirs de niveau (panneau mélaminé 19 mm, chants, tasseaux sapin 30×30 mm avec biseau à 45°, dominos 6×30 mm, déduction d'épaisseur de 19 mm et vis 4×50 mm).",
+          "itemIds": [
+            "C2.41",
+            "C2.42"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.1",
+          "contexte": "Choix, préparation des outillages et organisation ergonomique et sécurisée du poste en atelier pour la fabrication de 2 tablettes de niveau (découpe mélaminé 19 mm, chants, corroyage et biseau 45° sur tasseaux sapin 30×30 mm, usinage dominos 6×30 mm).",
+          "itemIds": [
+            "C3.13",
+            "C3.15"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.1",
+          "contexte": "Préparation du matériel et des accessoires, pose de 2 tablettes-présentoirs de niveau en parfumerie (déduction d'épaisseur de 19 mm, tasseaux sapin 30×30 mm, dominos 6×30 mm, vis 4×50 mm), puis désinstallation, contrôle et rangement du poste.",
+          "itemIds": [
+            "C4.11",
+            "C4.12",
+            "C4.17",
+            "C4.18"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C6",
+          "ctId": "C6.3",
+          "contexte": "Compte rendu et suivi des choix, réglages et contrôles lors de la fabrication en atelier et de la pose de 2 tablettes-présentoirs de niveau (déduction de 19 mm, tasseaux sapin 30×30 mm, dominos 6×30 mm, vis 4×50 mm",
+          "itemIds": [
+            "C6.32"
+          ],
+          "_open": true
+        }
+      ]
     }
   ],
   "projets": [
