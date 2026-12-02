@@ -6099,6 +6099,81 @@
           "_open": false
         }
       ]
+    },
+    {
+      "id": "eval1796246417835",
+      "projetId": "proj1794954432537",
+      "projetNom": "Pose de tablette",
+      "classeId": "c1",
+      "classeNom": "2TMA",
+      "profId": "p3",
+      "date": "2026-12-02",
+      "isCCF": false,
+      "eleveNotes": {
+        "s1787998954062": {
+          "C1.23": null,
+          "C1.21": null,
+          "C2.41": null,
+          "C2.42": null,
+          "C3.13": null,
+          "C3.15": null,
+          "C4.11": null,
+          "C4.12": null,
+          "C4.17": null,
+          "C4.18": null
+        }
+      },
+      "blocsSnapshot": [
+        {
+          "capId": "C1",
+          "ctId": "C1.2",
+          "contexte": "trouver dans quel ordre faire les étapes en atelier puis sur le chantier et vérifier comment ça se passe.",
+          "itemIds": [
+            "C1.23",
+            "C1.21"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C2",
+          "ctId": "C2.4",
+          "contexte": "Faire la liste des étapes et du matériel (et des personnes concernées) pour fabriquer en atelier et poser sur le chantier.",
+          "itemIds": [
+            "C2.41",
+            "C2.42"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.1",
+          "contexte": "Choisir et préparer les bons outils et ranger mon poste de travail de façon pratique et sûre à l'atelier pour fabriquer.",
+          "itemIds": [
+            "C3.13",
+            "C3.15"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.1",
+          "contexte": "Préparer le matériel (outils, machines...) et les petits accessoires (vis, dominos, forets, mèches...) dont j'ai besoin.",
+          "itemIds": [
+            "C4.11",
+            "C4.12",
+            "C4.17",
+            "C4.18"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C6",
+          "ctId": "C6.4",
+          "contexte": "Noter et expliquer mes choix, mes réglages et mes contrôles pendant la fabrication à l'atelier et la pose.",
+          "itemIds": [],
+          "_open": true
+        }
+      ]
     }
   ],
   "projets": [
@@ -8498,81 +8573,81 @@
         ],
         "lignes": [
           {
-            "id": "h17962455850010.4711365740060247",
-            "groupe": "repérer et analyser les étapes pour fabriquer en atelier et poser sur chantier mes 2 tablettes de niveau (ex. : découpe du mélaminé, chants, tasseau à 45°, dominos, calcul avec déduction de 19 mm, pose et contrôle de niveau).",
+            "id": "h17962464750840.9833720218704866",
+            "groupe": "trouver dans quel ordre faire les étapes en atelier puis sur le chantier et vérifier comment ça se passe.",
             "estEntete": true
           },
           {
-            "id": "l17962455850010.4466723970898857",
+            "id": "l17962464750840.2148224044136966",
             "groupe": "",
-            "onDemande": "Repérer les étapes pour fabriquer, poser ou démonter.",
+            "onDemande": "Repérer les étapes pour fabriquer et poser.",
             "onExige": "L'analyse des étapes est effectuée sans erreur.",
             "competence": "C1.21",
             "blocIdx": 0,
             "estEntete": false
           },
           {
-            "id": "l17962455850010.9424604885602115",
+            "id": "l17962464750840.33690995330532747",
             "groupe": "",
-            "onDemande": "Lister le matériel et les outils pour fabriquer et poser.",
+            "onDemande": "Repérer les outils pour fabriquer et poser.",
             "onExige": "Les moyens recensés sont compatibles avec la fabrication et la mise en œuvre.",
             "competence": "C1.23",
             "blocIdx": 0,
             "estEntete": false
           },
           {
-            "id": "h17962455850010.8783740659020846",
-            "groupe": "Recensement des phases et des moyens humains et matériels pour la fabrication en atelier et la pose sur chantier de 2 tablettes-présentoirs de niveau (panneau mélaminé 19 mm, chants, tasseaux sapin 30×30 mm avec biseau à 45°, dominos 6×30 mm, déduction d'épaisseur de 19 mm et vis 4×50 mm).",
+            "id": "h17962464750840.07900250454967783",
+            "groupe": "Faire la liste des étapes et du matériel (et des personnes concernées) pour fabriquer en atelier et poser sur le chantier.",
             "estEntete": true
           },
           {
-            "id": "l17962455850010.5905837960292687",
+            "id": "l17962464750840.3396994908898878",
             "groupe": "",
-            "onDemande": "Lister les étapes pour fabriquer, poser ou démonter.",
+            "onDemande": "Repérer les étapes pour fabriquer et poser.",
             "onExige": "L'inventaire des phases est complet.",
             "competence": "C2.41",
             "blocIdx": 1,
             "estEntete": false
           },
           {
-            "id": "l17962455850010.9269158967582201",
+            "id": "l17962464750840.7947393784848258",
             "groupe": "",
-            "onDemande": "Lister les personnes et le matériel nécessaires.",
+            "onDemande": "Repérer le matériel nécessaires.",
             "onExige": "Les moyens humains sont adaptés.",
             "competence": "C2.42",
             "blocIdx": 1,
             "estEntete": false
           },
           {
-            "id": "h17962455850010.7789198768407926",
-            "groupe": "Choix, préparation des outillages et organisation ergonomique et sécurisée du poste en atelier pour la fabrication de 2 tablettes de niveau (découpe mélaminé 19 mm, chants, corroyage et biseau 45° sur tasseaux sapin 30×30 mm, usinage dominos 6×30 mm).",
+            "id": "h17962464750840.37226964666312745",
+            "groupe": "Choisir et préparer les bons outils et ranger mon poste de travail de façon pratique et sûre à l'atelier pour fabriquer.",
             "estEntete": true
           },
           {
-            "id": "l17962455850010.9385653732708961",
+            "id": "l17962464750840.22208156164670922",
             "groupe": "",
-            "onDemande": "Choisir et préparer les bons outils et accessoires (mèches, forets, équerre, niveau...) pour tracer, couper, usiner, assembler ou finir mon ouvrage.",
+            "onDemande": "Choisir et préparer les bons outils et accessoires (mèches, forets, équerre, niveau...) pour tracer, couper, usiner et assembler.",
             "onExige": "Les outillages et accessoires préparés sont conformes aux données opératoires.",
             "competence": "C3.13",
             "blocIdx": 2,
             "estEntete": false
           },
           {
-            "id": "l17962455850010.639342570817296",
+            "id": "l17962464750840.9596204067655361",
             "groupe": "",
-            "onDemande": "Placer mes pièces (bois, panneaux, tablettes) et mes accessoires de façon pratique et sûre avant et après mon poste de travail, sans gêner le passage.",
+            "onDemande": "Placer mes pièces (bois, panneaux, tablettes) et mes accessoires de façon pratique et sûre avant et après mon poste de travail.",
             "onExige": "Les règles d'ergonomie sont respectées. Les règles de prévention et de sécurité sont respectées.",
             "competence": "C3.15",
             "blocIdx": 2,
             "estEntete": false
           },
           {
-            "id": "h17962455850010.6920953798429629",
-            "groupe": "Préparation du matériel et des accessoires, pose de 2 tablettes-présentoirs de niveau en parfumerie (déduction d'épaisseur de 19 mm, tasseaux sapin 30×30 mm, dominos 6×30 mm, vis 4×50 mm), puis désinstallation, contrôle et rangement du poste.",
+            "id": "h17962464750840.3983745679893824",
+            "groupe": "Préparer le matériel (outils, machines...) et les petits accessoires (vis, dominos, forets, mèches...) dont j'ai besoin.",
             "estEntete": true
           },
           {
-            "id": "l17962455850010.507064499711944",
+            "id": "l17962464750840.8400090147092124",
             "groupe": "",
             "onDemande": "Choisir et préparer les machines électroportatives, les outils et le matériel adaptés pour poser sur le chantier.",
             "onExige": "Les matériels et les machines préparés correspondent aux besoins.",
@@ -8581,7 +8656,7 @@
             "estEntete": false
           },
           {
-            "id": "l17962455850010.02898528090117347",
+            "id": "l17962464750840.48529967908809746",
             "groupe": "",
             "onDemande": "Rassembler et vérifier les petits accessoires (vis, chevilles, dominos, forets, mèches...) nécessaires pour poser l'ouvrage.",
             "onExige": "L'ensemble est préparé sans erreur.",
@@ -8590,7 +8665,7 @@
             "estEntete": false
           },
           {
-            "id": "l17962455850010.18191799779763684",
+            "id": "l17962464750840.2912146020477624",
             "groupe": "",
             "onDemande": "Désinstaller le poste de travail",
             "onExige": "Les matériels sont désinstallés conformément aux procédures et consignes de sécurité.",
@@ -8599,7 +8674,7 @@
             "estEntete": false
           },
           {
-            "id": "l17962455850010.6116724646926671",
+            "id": "l17962464750840.4011349833921841",
             "groupe": "",
             "onDemande": "Contrôler et ranger les matériels, machines et outillages",
             "onExige": "Les matériels, machines et outillages sont contrôlés, rangés pour une nouvelle utilisation.",
@@ -8608,16 +8683,11 @@
             "estEntete": false
           },
           {
-            "id": "h17962455850010.6602127188768788",
-            "groupe": "Compte rendu et suivi des choix, réglages et contrôles lors de la fabrication en atelier et de la pose de 2 tablettes-présentoirs de niveau (déduction de 19 mm, tasseaux sapin 30×30 mm, dominos 6×30 mm, vis 4×50 mm",
-            "estEntete": true
-          },
-          {
-            "id": "l17962455850010.44927427969746736",
-            "groupe": "",
-            "onDemande": "Expliquer ce que j'ai fait et choisi pour ajuster, fabriquer et poser mes 2 tablettes de niveau.",
-            "onExige": "Le compte-rendu est clair, précis.",
-            "competence": "C6.32",
+            "id": "l17962464750840.21993764284488604",
+            "groupe": "Noter et expliquer mes choix, mes réglages et mes contrôles pendant la fabrication à l'atelier et la pose.",
+            "onDemande": "Communiquer, rendre compte de son activité.",
+            "onExige": "La prise de contact est correcte.",
+            "competence": "C6.4",
             "blocIdx": 4,
             "estEntete": false
           }
