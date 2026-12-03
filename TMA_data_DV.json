@@ -8692,7 +8692,16 @@
             "estEntete": false
           }
         ]
-      }
+      },
+      "documents": [
+        {
+          "id": "doc1796307014137",
+          "nom": "TP Tablette.pdf",
+          "chemin": "documents/DV/proj1794954432537/doc1796307014137_TP_Tablette.pdf",
+          "taille": 231135,
+          "date": "2026-12-03T14:10:17.015Z"
+        }
+      ]
     }
   ],
   "pfmps": [
