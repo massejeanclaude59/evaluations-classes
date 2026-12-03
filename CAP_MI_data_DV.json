@@ -3114,9 +3114,9 @@
       "classeId": "c1780086085704",
       "classeNom": "TC-Men",
       "profId": null,
-      "entrepriseId": null,
-      "entreprise": "",
-      "tuteur": "",
+      "entrepriseId": "ent1796302869978",
+      "entreprise": "SAS Delwarde",
+      "tuteur": "Delattre christophe",
       "date": "2026-11-30",
       "debut": "2026-11-30",
       "fin": "2026-12-18",
@@ -3629,6 +3629,17 @@
       "telTuteur": "06 62 75 26 75",
       "note": "",
       "id": "ent1796302745147"
+    },
+    {
+      "nom": "SAS Delwarde",
+      "chef": "",
+      "telBureau": "03 27 29 43 52",
+      "telMobile": "",
+      "adresse": "Z.I N°1 rue du 19 mars 196259770MARLY",
+      "tuteur": "Delattre christophe",
+      "telTuteur": "",
+      "note": "",
+      "id": "ent1796302869978"
     }
   ],
   "sessionsPfmp": [
