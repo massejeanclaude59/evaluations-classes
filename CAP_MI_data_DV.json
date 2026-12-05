@@ -1112,7 +1112,7 @@
         {
           "capId": "C1",
           "ctId": "C1.1",
-          "contexte": "",
+          "contexte": "Je lis le plan ",
           "itemIds": [
             "C1.1.3"
           ],
@@ -1121,13 +1121,53 @@
         {
           "capId": "C3",
           "ctId": "C3.6",
-          "contexte": "",
+          "contexte": "Je relève les mesures et les angles",
           "itemIds": [
-            "C3.6.1",
-            "C3.6.2",
-            "C3.6.3",
-            "C3.6.4",
-            "C3.6.5",
+            "C3.6.1"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.6",
+          "contexte": "Je trace mes pièces",
+          "itemIds": [
+            "C3.6.2"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.6",
+          "contexte": "Je choisis et monte l'outil",
+          "itemIds": [
+            "C3.6.3"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.6",
+          "contexte": "Je règle la machines et les sécurités",
+          "itemIds": [
+            "C3.6.4"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.8",
+          "contexte": "Je colle et je fini les chants",
+          "itemIds": [
+            "C3.8.8"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.6",
+          "contexte": "Je range mon poste ",
+          "itemIds": [
             "C3.6.6"
           ],
           "_open": true
@@ -1135,7 +1175,7 @@
         {
           "capId": "C3",
           "ctId": "C3.5",
-          "contexte": "",
+          "contexte": "Je trace la hauteur de pose ",
           "itemIds": [
             "C3.5.2"
           ],
@@ -1144,10 +1184,35 @@
         {
           "capId": "C3",
           "ctId": "C3.8",
-          "contexte": "",
+          "contexte": "Je présente la tablette et les tasseaux ",
           "itemIds": [
-            "C3.8.3",
-            "C3.8.4",
+            "C3.8.1"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.8",
+          "contexte": "J'assemble avec les domino",
+          "itemIds": [
+            "C3.8.3"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.8",
+          "contexte": "Je règles niveau, alignement et jeux ",
+          "itemIds": [
+            "C3.8.4"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.8",
+          "contexte": "Je fixe au mur ",
+          "itemIds": [
             "C3.8.5"
           ],
           "_open": true
@@ -1155,7 +1220,7 @@
         {
           "capId": "C3",
           "ctId": "C3.2",
-          "contexte": "",
+          "contexte": "Je nettoie et je range la zone ",
           "itemIds": [
             "C3.2.10"
           ],
@@ -1164,13 +1229,148 @@
         {
           "capId": "C4",
           "ctId": "C4.1",
-          "contexte": "",
+          "contexte": "J'explique mon travail : temps, étapes, problèmes, solutions , contrôle",
           "itemIds": [
             "C4.1.2"
           ],
           "_open": true
         }
-      ]
+      ],
+      "ficheContrat": {
+        "activite": "Pose de tablettes de niveau",
+        "duree": "",
+        "objectif": "implanter, régler et fixer une tablette de niveau à la hauteur demandée.",
+        "_srcNom": "Pose de tablettes de niveau",
+        "_srcDescriptif": "implanter, régler et fixer une tablette de niveau à la hauteur demandée.",
+        "onDonne": [
+          "Les plans de définition",
+          "Le bois corroyé",
+          "Les panneaux débités",
+          "Cellule de pose à disposition.",
+          "L'outillage électroportatif est à votre disposition.",
+          "Le processus de fabrication",
+          "Le cahier des charges"
+        ],
+        "lignes": [
+          {
+            "id": "l17964516170630.49486767827588274",
+            "groupe": "",
+            "onDemande": "Identifier, localiser, caractériser et décrire un élément, un ouvrage ou une partie d’ouvrage constitutif : forme géométrique, dimensions, nature, qualité, spécificités.",
+            "onExige": "L’identification et la localisation de l’élément sont réalisées sans erreur. L’élément est correctement repéré, caractérisé et désigné. Les dimensions et les angles sont correctement identifiés.",
+            "competence": "C1.1.3",
+            "blocIdx": 0,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.5966846397776557",
+            "groupe": "",
+            "onDemande": "Relever les éléments (dimensions, angles, formes).",
+            "onExige": "Les valeurs relevées permettent de réaliser le tracé. Les outils utilisés sont adaptés.",
+            "competence": "C3.6.1",
+            "blocIdx": 1,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.134707444974558",
+            "groupe": "",
+            "onDemande": "Reporter, tracer et traîner les éléments à adapter ou les gabarits.",
+            "onExige": "Les tracés correspondent à la forme à obtenir.",
+            "competence": "C3.6.2",
+            "blocIdx": 1,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.959847986336798",
+            "groupe": "",
+            "onDemande": "Choisir et monter l’outil adapté à l’opération à réaliser.",
+            "onExige": "L’outil choisi est adapté à l’usinage à réaliser et au niveau de finition défini.\nLe montage de l’outil respecte les règles de sécurité.",
+            "competence": "C3.6.3",
+            "blocIdx": 1,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.02627135432709604",
+            "groupe": "",
+            "onDemande": "Régler la machine et mettre en place les organes de sécurité.",
+            "onExige": "Le réglage effectué permet d’obtenir l’usinage désiré.\nLes organes de sécurité sont efficients (carters, aspiration…).",
+            "competence": "C3.6.4",
+            "blocIdx": 1,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.5699343694681314",
+            "groupe": "",
+            "onDemande": "Couper et ajuster les éléments d’adaptation (tapées, pré-batis, pré-cadres, tasseaux).",
+            "onExige": "L’élément est correctement immobilisé et permet l’usinage en toute sécurité.\nLes E.P.I. adaptés sont portés.\nL’état de surface obtenu répond aux exigen­ces.\nLa pièce est parfaitement adaptée.",
+            "competence": "C3.6.5",
+            "blocIdx": 1,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.4562828013733161",
+            "groupe": "",
+            "onDemande": "Remettre le poste de travail dans son état initial",
+            "onExige": "Les déchets sont identifiés, triés et évacués.\nL’outillage est nettoyé et rangé.",
+            "competence": "C3.6.6",
+            "blocIdx": 1,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.9690196536590675",
+            "groupe": "",
+            "onDemande": "Tracer l’implantation des ouvrages (axes, alignements, angles, niveau, aplomb).",
+            "onExige": "Les axes, alignements et repères sont implantés sans erreur. Les surfaces fonctionnelles de référence sont correctement positionnées.",
+            "competence": "C3.5.2",
+            "blocIdx": 2,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.07556008611449294",
+            "groupe": "",
+            "onDemande": "Assembler et solidariser entre eux les différents éléments ou composants.",
+            "onExige": "L’utilisation des matériels est rationnelle",
+            "competence": "C3.8.3",
+            "blocIdx": 3,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.12513324134301473",
+            "groupe": "",
+            "onDemande": "Régler les positions :\n- niveau et aplomb,\n- alignement, jeux, épaisseurs…",
+            "onExige": "Le positionnement de l’ouvrage est conforme aux plans et aux instructions.",
+            "competence": "C3.8.4",
+            "blocIdx": 3,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.11431862701506401",
+            "groupe": "",
+            "onDemande": "Mettre en œuvre les fixations adaptées au\nsupport :\n- scellement hydraulique,\n- scellement chimique,\n- fixation mécanique.",
+            "onExige": "Les consignes de mise œuvre sont respectées (niveaux, aplombs…).\nLes fixations respectent les contraintes imposées.",
+            "competence": "C3.8.5",
+            "blocIdx": 3,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.8159627538537757",
+            "groupe": "",
+            "onDemande": "Désinstaller et ranger les postes de travail et les zones d'activités en fin de chantier.",
+            "onExige": "Les matériels sont déposés, contrôlés, stockés conformément au mode opératoire.\nL’identification et le tri des déchets sont réalisés.\nL’évacuation est effectuée.",
+            "competence": "C3.2.10",
+            "blocIdx": 4,
+            "estEntete": false
+          },
+          {
+            "id": "l17964516170630.5722447011916664",
+            "groupe": "",
+            "onDemande": "Rendre compte d’une activité (étapes, temps passés, problèmes rencontrés, solutions, contrôles).",
+            "onExige": "Les aléas sont identifiés et exprimés. Les fiches de suivi (temps, matières, contrôles) sont exploitables.",
+            "competence": "C4.1.2",
+            "blocIdx": 5,
+            "estEntete": false
+          }
+        ]
+      }
     }
   ],
   "referentiel": {
