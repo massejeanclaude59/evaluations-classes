@@ -1103,6 +1103,74 @@
           }
         ]
       }
+    },
+    {
+      "id": "proj1796450855282",
+      "nom": "Pose de tablettes de niveau",
+      "descriptif": "implanter, régler et fixer une tablette de niveau à la hauteur demandée.",
+      "blocs": [
+        {
+          "capId": "C1",
+          "ctId": "C1.1",
+          "contexte": "",
+          "itemIds": [
+            "C1.1.3"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.6",
+          "contexte": "",
+          "itemIds": [
+            "C3.6.1",
+            "C3.6.2",
+            "C3.6.3",
+            "C3.6.4",
+            "C3.6.5",
+            "C3.6.6"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.5",
+          "contexte": "",
+          "itemIds": [
+            "C3.5.2"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.8",
+          "contexte": "",
+          "itemIds": [
+            "C3.8.3",
+            "C3.8.4",
+            "C3.8.5"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.2",
+          "contexte": "",
+          "itemIds": [
+            "C3.2.10"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.1",
+          "contexte": "",
+          "itemIds": [
+            "C4.1.2"
+          ],
+          "_open": true
+        }
+      ]
     }
   ],
   "referentiel": {
