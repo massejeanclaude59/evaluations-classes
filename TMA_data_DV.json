@@ -8521,6 +8521,13 @@
       "descriptif": "Pose de tablette en melaminé de niveau",
       "blocs": [
         {
+          "capId": "",
+          "ctId": "",
+          "contexte": "A l'atelier",
+          "itemIds": [],
+          "_open": true
+        },
+        {
           "capId": "C1",
           "ctId": "C1.1",
           "contexte": "J'identifie les formes et les dimensions",
@@ -8750,58 +8757,49 @@
         ],
         "lignes": [
           {
-            "id": "h17963070219610.7671889582708363",
-            "groupe": "trouver dans quel ordre faire les étapes en atelier puis sur le chantier et vérifier comment ça se passe.",
+            "id": "h17964661640660.7866197267232147",
+            "groupe": "J'identifie les formes et les dimensions",
             "estEntete": true
           },
           {
-            "id": "l17963070219610.453598236044633",
+            "id": "l17964661640660.4893616841811079",
             "groupe": "",
-            "onDemande": "Repérer les étapes pour fabriquer et poser.",
-            "onExige": "L'analyse des étapes est effectuée sans erreur.",
-            "competence": "C1.21",
+            "onDemande": "Identifier les caractéristiques géométriques et dimensionnelles",
+            "onExige": "Le recensement des caractéristiques géométriques et dimensionnelles est exact.",
+            "competence": "C1.15",
             "blocIdx": 0,
             "estEntete": false
           },
           {
-            "id": "l17963070219610.23858144169129303",
-            "groupe": "",
-            "onDemande": "Repérer les outils pour fabriquer et poser.",
-            "onExige": "Les moyens recensés sont compatibles avec la fabrication et la mise en œuvre.",
-            "competence": "C1.23",
-            "blocIdx": 0,
-            "estEntete": false
-          },
-          {
-            "id": "h17963070219610.4860065109088053",
-            "groupe": "Faire la liste des étapes et du matériel (et des personnes concernées) pour fabriquer en atelier et poser sur le chantier.",
+            "id": "h17964661640660.16592337974582005",
+            "groupe": "Je repère les risques et je me protège EPI",
             "estEntete": true
           },
           {
-            "id": "l17963070219610.04554611618763105",
+            "id": "l17964661640660.00650237657667696",
             "groupe": "",
-            "onDemande": "Repérer les étapes pour fabriquer et poser.",
-            "onExige": "L'inventaire des phases est complet.",
-            "competence": "C2.41",
+            "onDemande": "Identifier les risques d'accident et les risques d'atteinte à la santé liés au poste de travail",
+            "onExige": "Les risques sont identifiés et localisés.",
+            "competence": "C3.11",
             "blocIdx": 1,
             "estEntete": false
           },
           {
-            "id": "l17963070219610.4638211349171346",
+            "id": "l17964661640660.646318204548795",
             "groupe": "",
-            "onDemande": "Repérer le matériel nécessaires.",
-            "onExige": "Les moyens humains sont adaptés.",
-            "competence": "C2.42",
+            "onDemande": "Mettre en œuvre les mesures de prévention",
+            "onExige": "Les mesures de prévention sont adaptées aux risques identifiés.",
+            "competence": "C3.12",
             "blocIdx": 1,
             "estEntete": false
           },
           {
-            "id": "h17963070219610.9264683088114202",
-            "groupe": "Choisir et préparer les bons outils et ranger mon poste de travail de façon pratique et sûre à l'atelier pour fabriquer.",
+            "id": "h17964661640660.5520712734087626",
+            "groupe": "Je prépare mes outils et accessoires",
             "estEntete": true
           },
           {
-            "id": "l17963070219610.7469134787594763",
+            "id": "l17964661640660.9679578817079914",
             "groupe": "",
             "onDemande": "Choisir et préparer les bons outils et accessoires (mèches, forets, équerre, niveau...) pour tracer, couper, usiner et assembler.",
             "onExige": "Les outillages et accessoires préparés sont conformes aux données opératoires.",
@@ -8810,62 +8808,283 @@
             "estEntete": false
           },
           {
-            "id": "l17963070219610.3479082662373496",
-            "groupe": "",
-            "onDemande": "Placer mes pièces (bois, panneaux, tablettes) et mes accessoires de façon pratique et sûre avant et après mon poste de travail.",
-            "onExige": "Les règles d'ergonomie sont respectées. Les règles de prévention et de sécurité sont respectées.",
-            "competence": "C3.15",
-            "blocIdx": 2,
-            "estEntete": false
-          },
-          {
-            "id": "h17963070219610.9891217324340391",
-            "groupe": "Préparer le matériel (outils, machines...) et les petits accessoires (vis, dominos, forets, mèches...) dont j'ai besoin.",
+            "id": "h17964661640660.9095622108810513",
+            "groupe": "Je met en route la machine ",
             "estEntete": true
           },
           {
-            "id": "l17963070219610.5798670507446972",
+            "id": "l17964661640660.19830283833089468",
+            "groupe": "",
+            "onDemande": "Procéder à la mise en route des mouvements nécessaires à l'opération d'usinage",
+            "onExige": "La procédure de mise en route est respectée.",
+            "competence": "C3.41",
+            "blocIdx": 3,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.44814173928991885",
+            "groupe": "Je débite le mélanine et les tasseaux (coupe à 45°)",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.3487624862795504",
+            "groupe": "",
+            "onDemande": "Usiner les éléments",
+            "onExige": "La conduite de l'usinage est maîtrisée.",
+            "competence": "C3.42",
+            "blocIdx": 4,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.2700962082437188",
+            "groupe": "Je contrôle mes pièces ",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.6983659999569053",
+            "groupe": "",
+            "onDemande": "Contrôler les éléments usinés",
+            "onExige": "Les résultats sont conformes aux spécifications.",
+            "competence": "C3.43",
+            "blocIdx": 5,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.64792609552973",
+            "groupe": "Je colle les chants côtés puis façade",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.649451621239388",
+            "groupe": "",
+            "onDemande": "Encoller et/ou insérer les pièces et les composants",
+            "onExige": "L'encollage est conforme aux prescriptions.",
+            "competence": "C3.52",
+            "blocIdx": 6,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.9854986409725136",
+            "groupe": "Je finis les chants: chanfrein à 45°, ponçage.",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.2725892367105326",
+            "groupe": "",
+            "onDemande": "Préparer les surfaces à traiter (ponçage, égrainage…)",
+            "onExige": "Les surfaces sont préparées selon le niveau de qualité demandé.",
+            "competence": "C3.63",
+            "blocIdx": 7,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.0742243855250293",
+            "groupe": "Je trace les axes de domino",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.5489548253499344",
+            "groupe": "",
+            "onDemande": "Représenter et réaliser sous forme papier ou informatisée et autres supports : les relevés de situation de chantiers, les tracés d'atelier, les dessins de fabrication, les tracés des formes complexes.",
+            "onExige": "Les relevés, tracés, dessins de fabrication et formes complexes sont exploitables. Les tracés respectent le cahier des charges et les normes en vigueur.",
+            "competence": "C2.21",
+            "blocIdx": 8,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.12978610345820618",
+            "groupe": "J'usine les mortaise à la domino (électroportatif)",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.49564255046972827",
+            "groupe": "",
+            "onDemande": "Usiner les éléments",
+            "onExige": "La conduite de l'usinage est maîtrisée.",
+            "competence": "C3.42",
+            "blocIdx": 9,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.613920532868406",
+            "groupe": "J'assemble la tablette et les tasseaux",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.0498237811957033",
+            "groupe": "",
+            "onDemande": "Cadrer, monter et solidariser les sous-ensembles",
+            "onExige": "La méthodologie est respectée.",
+            "competence": "C3.62",
+            "blocIdx": 10,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.12906067442949398",
+            "groupe": "Je remets mon poste en état ",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.16596362367487605",
+            "groupe": "",
+            "onDemande": "Remettre les postes de travail dans leur état initial",
+            "onExige": "Le poste de travail est opérationnel.",
+            "competence": "C3.45",
+            "blocIdx": 11,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.9413711693426148",
+            "groupe": "Sur chantier ",
+            "estEntete": true
+          },
+          {
+            "id": "h17964661640660.4955314073259859",
+            "groupe": "Je prépare les machines électroportatives et les outils ",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.8376961244078638",
             "groupe": "",
             "onDemande": "Choisir et préparer les machines électroportatives, les outils et le matériel adaptés pour poser sur le chantier.",
             "onExige": "Les matériels et les machines préparés correspondent aux besoins.",
             "competence": "C4.11",
-            "blocIdx": 3,
+            "blocIdx": 14,
             "estEntete": false
           },
           {
-            "id": "l17963070219610.111144697675016",
+            "id": "h17964661640660.6882811259789064",
+            "groupe": "Je vérifie le mur et les repères existants",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.1882868493684361",
             "groupe": "",
-            "onDemande": "Rassembler et vérifier les petits accessoires (vis, chevilles, dominos, forets, mèches...) nécessaires pour poser l'ouvrage.",
-            "onExige": "L'ensemble est préparé sans erreur.",
-            "competence": "C4.12",
-            "blocIdx": 3,
+            "onDemande": "Vérifier les référentiels et les réservations existants : niveau de sol brut, sol fini…, aplomb des murs, géométrie des baies et trémies…, axes et alignement",
+            "onExige": "Les référentiels existants et les réservations sont correctement identifiés et vérifiés.",
+            "competence": "C4.22",
+            "blocIdx": 15,
             "estEntete": false
           },
           {
-            "id": "l17963070219610.15082130381334413",
+            "id": "h17964661640660.050447998425987794",
+            "groupe": "Je trace la hauteur: hauteur finie",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.413315742537251",
+            "groupe": "",
+            "onDemande": "Tracer l'implantation des ouvrages : axes, alignements, épaisseurs, niveau, aplomb, surfaces de référence, répartition, calepinage…",
+            "onExige": "Les tracés sont effectués avec méthode et sont justes.",
+            "competence": "C4.31",
+            "blocIdx": 16,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.7801686874980248",
+            "groupe": "Je positionne les fixations ",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.10213503239751953",
+            "groupe": "",
+            "onDemande": "Positionner les fixations",
+            "onExige": "Le positionnement des fixations est effectué sans erreur.",
+            "competence": "C4.45",
+            "blocIdx": 17,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.7378217364224607",
+            "groupe": "Je perce et je visse le tasseau (vis)",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.38073742620785467",
+            "groupe": "",
+            "onDemande": "Mettre en œuvre les fixations sur les supports : scellement hydraulique, scellement chimique, fixation mécanique",
+            "onExige": "Les fixations sont correctement posées.",
+            "competence": "C4.52",
+            "blocIdx": 18,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.8362900629681331",
+            "groupe": "Je règles : niveau, alignement et jeux ",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.4759694539786882",
+            "groupe": "",
+            "onDemande": "Régler définitivement les ouvrages : niveau et aplomb, alignements, jeux, épaisseurs, mobilités et fonctionnement",
+            "onExige": "Les réglages respectent les conditions fonctionnelles de l'ouvrage.",
+            "competence": "C4.51",
+            "blocIdx": 19,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.15428636437391507",
+            "groupe": "Je controle mon travail",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.7578520481407374",
+            "groupe": "",
+            "onDemande": "Vérifier les mobilités et le bon fonctionnement des ouvrages",
+            "onExige": "Le bon fonctionnement de l'ouvrage est assuré.",
+            "competence": "C4.55",
+            "blocIdx": 20,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.2506612988696236",
+            "groupe": "Je nettoie l'ouvrage et la zone ",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.22405002359560544",
+            "groupe": "",
+            "onDemande": "Nettoyer les ouvrages et les zones de l'intervention",
+            "onExige": "Le nettoyage est correctement effectué.",
+            "competence": "C4.75",
+            "blocIdx": 21,
+            "estEntete": false
+          },
+          {
+            "id": "h17964661640660.6026811965313791",
+            "groupe": "Je contrôle et je range les machines et outils",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.3080915213038308",
             "groupe": "",
             "onDemande": "Désinstaller le poste de travail",
             "onExige": "Les matériels sont désinstallés conformément aux procédures et consignes de sécurité.",
             "competence": "C4.17",
-            "blocIdx": 3,
+            "blocIdx": 22,
             "estEntete": false
           },
           {
-            "id": "l17963070219610.5072511856641293",
+            "id": "l17964661640660.26874659057418426",
             "groupe": "",
             "onDemande": "Contrôler et ranger les matériels, machines et outillages",
             "onExige": "Les matériels, machines et outillages sont contrôlés, rangés pour une nouvelle utilisation.",
             "competence": "C4.18",
-            "blocIdx": 3,
+            "blocIdx": 22,
             "estEntete": false
           },
           {
-            "id": "l17963070219610.5533206288801507",
-            "groupe": "Noter et expliquer mes choix, mes réglages et mes contrôles pendant la fabrication à l'atelier et la pose.",
-            "onDemande": "Communiquer, rendre compte de son activité.",
-            "onExige": "La prise de contact est correcte.",
-            "competence": "C6.4",
-            "blocIdx": 4,
+            "id": "h17964661640660.9634285197839018",
+            "groupe": "J'explique mon travail: étapes, temps, contrôles, ajustements ",
+            "estEntete": true
+          },
+          {
+            "id": "l17964661640660.9172510723639027",
+            "groupe": "",
+            "onDemande": "Exposer et expliciter l'ensemble des informations et des décisions relatives à la gestion du suivi de l'ajustement, de la fabrication et de la pose",
+            "onExige": "Le compte-rendu est clair, précis.",
+            "competence": "C6.32",
+            "blocIdx": 23,
             "estEntete": false
           }
         ]
