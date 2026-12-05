@@ -8522,41 +8522,204 @@
       "blocs": [
         {
           "capId": "C1",
-          "ctId": "C1.2",
-          "contexte": "trouver dans quel ordre faire les étapes en atelier puis sur le chantier et vérifier comment ça se passe.",
+          "ctId": "C1.1",
+          "contexte": "J'identifie les formes et les dimensions",
           "itemIds": [
-            "C1.23",
-            "C1.21"
-          ],
-          "_open": true
-        },
-        {
-          "capId": "C2",
-          "ctId": "C2.4",
-          "contexte": "Faire la liste des étapes et du matériel (et des personnes concernées) pour fabriquer en atelier et poser sur le chantier.",
-          "itemIds": [
-            "C2.41",
-            "C2.42"
+            "C1.15"
           ],
           "_open": true
         },
         {
           "capId": "C3",
           "ctId": "C3.1",
-          "contexte": "Choisir et préparer les bons outils et ranger mon poste de travail de façon pratique et sûre à l'atelier pour fabriquer.",
+          "contexte": "Je repère les risques et je me protège EPI",
           "itemIds": [
-            "C3.13",
-            "C3.15"
+            "C3.11",
+            "C3.12"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.1",
+          "contexte": "Je prépare mes outils et accessoires",
+          "itemIds": [
+            "C3.13"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.4",
+          "contexte": "Je met en route la machine ",
+          "itemIds": [
+            "C3.41"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.4",
+          "contexte": "Je débite le mélanine et les tasseaux (coupe à 45°)",
+          "itemIds": [
+            "C3.42"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.4",
+          "contexte": "Je contrôle mes pièces ",
+          "itemIds": [
+            "C3.43"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.5",
+          "contexte": "Je colle les chants côtés puis façade",
+          "itemIds": [
+            "C3.52"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.6",
+          "contexte": "Je finis les chants: chanfrein à 45°, ponçage.",
+          "itemIds": [
+            "C3.63"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C2",
+          "ctId": "C2.2",
+          "contexte": "Je trace les axes de domino",
+          "itemIds": [
+            "C2.21"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.4",
+          "contexte": "J'usine les mortaise à la domino (électroportatif)",
+          "itemIds": [
+            "C3.42"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.6",
+          "contexte": "J'assemble la tablette et les tasseaux",
+          "itemIds": [
+            "C3.62"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C3",
+          "ctId": "C3.4",
+          "contexte": "Je remets mon poste en état ",
+          "itemIds": [
+            "C3.45"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "",
+          "ctId": "",
+          "contexte": "Sur chantier ",
+          "itemIds": [],
+          "_open": true
+        },
+        {
+          "capId": "",
+          "ctId": "",
+          "contexte": "",
+          "itemIds": [],
+          "_open": false
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.1",
+          "contexte": "Je prépare les machines électroportatives et les outils ",
+          "itemIds": [
+            "C4.11"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.2",
+          "contexte": "Je vérifie le mur et les repères existants",
+          "itemIds": [
+            "C4.22"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.3",
+          "contexte": "Je trace la hauteur: hauteur finie",
+          "itemIds": [
+            "C4.31"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.4",
+          "contexte": "Je positionne les fixations ",
+          "itemIds": [
+            "C4.45"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.5",
+          "contexte": "Je perce et je visse le tasseau (vis)",
+          "itemIds": [
+            "C4.52"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.5",
+          "contexte": "Je règles : niveau, alignement et jeux ",
+          "itemIds": [
+            "C4.51"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.5",
+          "contexte": "Je controle mon travail",
+          "itemIds": [
+            "C4.55"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C4",
+          "ctId": "C4.7",
+          "contexte": "Je nettoie l'ouvrage et la zone ",
+          "itemIds": [
+            "C4.75"
           ],
           "_open": true
         },
         {
           "capId": "C4",
           "ctId": "C4.1",
-          "contexte": "Préparer le matériel (outils, machines...) et les petits accessoires (vis, dominos, forets, mèches...) dont j'ai besoin.",
+          "contexte": "Je contrôle et je range les machines et outils",
           "itemIds": [
-            "C4.11",
-            "C4.12",
             "C4.17",
             "C4.18"
           ],
@@ -8564,9 +8727,11 @@
         },
         {
           "capId": "C6",
-          "ctId": "C6.4",
-          "contexte": "Noter et expliquer mes choix, mes réglages et mes contrôles pendant la fabrication à l'atelier et la pose.",
-          "itemIds": [],
+          "ctId": "C6.3",
+          "contexte": "J'explique mon travail: étapes, temps, contrôles, ajustements ",
+          "itemIds": [
+            "C6.32"
+          ],
           "_open": true
         }
       ],
