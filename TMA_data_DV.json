@@ -6747,6 +6747,164 @@
           "_open": true
         }
       ]
+    },
+    {
+      "id": "eval1796762542233",
+      "projetId": "proj1796761480660",
+      "projetNom": "modélisation 3D sur topsolid",
+      "classeId": "c2",
+      "classeNom": "1TMA",
+      "profId": "p3",
+      "date": "2026-12-08",
+      "isCCF": false,
+      "eleveNotes": {
+        "s1788461659553": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        },
+        "s3": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        },
+        "s1789626773731": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        },
+        "s2": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        },
+        "s1787999019327": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        },
+        "s1788461624761": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        },
+        "s1779263718381": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        },
+        "s1789492954805": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        },
+        "s1": {
+          "C2.21": null,
+          "C1.15": null,
+          "C2.53": null,
+          "C2.21#2": null,
+          "C2.21#3": null,
+          "C1.15#2": null,
+          "C1.21": null
+        }
+      },
+      "blocsSnapshot": [
+        {
+          "capId": "C2",
+          "ctId": "C2.2",
+          "contexte": "Tracer le contour (4 segments, arc Ø 400 en passage) et poser les contraintes (perpendicularité, orientation X)",
+          "itemIds": [
+            "C2.21"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C1",
+          "ctId": "C1.1",
+          "contexte": "Coter 150 / 150 / 250, faire les congés R10 et coter l'esquisse sur le repère (100 / 125)",
+          "itemIds": [
+            "C1.15"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C2",
+          "ctId": "C2.5",
+          "contexte": "Extruder de 5 mm et enregistrer « Embase » dans le dossier Lampe",
+          "itemIds": [
+            "C2.53"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C2",
+          "ctId": "C2.2",
+          "contexte": "Tracer la ligne de 145 mm à 60°, l'arc R50 tangent et la parallèle de 5 mm",
+          "itemIds": [
+            "C2.21"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C2",
+          "ctId": "C2.2",
+          "contexte": "Tourner le profil à 360° autour de Y+ et enregistrer « Abat-jour »",
+          "itemIds": [
+            "C2.21"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C1",
+          "ctId": "C1.1",
+          "contexte": "Tracer les lignes 150 et 100 symétriques, entraxe 300, 4 arcs R200 tangents, points 5-6 alignés à 150",
+          "itemIds": [
+            "C1.15"
+          ],
+          "_open": true
+        },
+        {
+          "capId": "C1",
+          "ctId": "C1.2",
+          "contexte": "Faire la parallèle de 30 mm, les congés R10, extruder de 30 mm et enregistrer « Corps »",
+          "itemIds": [
+            "C1.21"
+          ],
+          "_open": true
+        }
+      ]
     }
   ],
   "projets": [
